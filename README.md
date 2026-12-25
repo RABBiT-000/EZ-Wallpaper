@@ -15,3 +15,8 @@ _How to install:
 - Custom text on any position on specific wallpaper with custom font and color setting (move the text with right click hold).
 - You can add custom border presets to the wallpaper with custom width and color setting.
 - You can save wallpaper as .PNG file with all the edits if needed.**
+
+Preview:
+
+<img width="1152" height="810" alt="q" src="https://github.com/user-attachments/assets/ea81071c-e52f-4df2-a932-ae4fef28c88e" />
+<img width="1137" height="813" alt="w" src="https://github.com/user-attachments/assets/cee87011-3778-443d-8a86-fdf10e9724bd" />
