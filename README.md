@@ -1,5 +1,7 @@
 ### EZ-Wallpaper
 
+// Made with Claude code // 
+
 More wallpaper customizations after clicking "Set as desktop background" on any image file. Application's .exe exists where you extracted, build and installed. 
 
 How to install:
